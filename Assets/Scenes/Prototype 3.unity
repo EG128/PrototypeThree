@@ -542,7 +542,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5690171606102032866, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 2f8d00bf5057f624e949aef802595da9, type: 3}
@@ -572,8 +573,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6663ea5e1bc4946999042529ab836120, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jumpForce: 10
-  gravityModifier: 1
+  jumpForce: 12
+  gravityModifier: 1.5
   isOnGround: 1
   gameOver: 0
 --- !u!65 &1790229507
@@ -595,8 +596,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 2.8844116, z: 0.89808846}
-  m_Center: {x: 0, y: 1.4247011, z: 0}
+  m_Size: {x: 1, y: 2.8705192, z: 0.75035375}
+  m_Center: {x: -4.088718e-17, y: 1.4177549, z: -0.018502176}
 --- !u!54 &1790229508
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -622,7 +623,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 112
+  m_Constraints: 90
   m_CollisionDetection: 0
 --- !u!1 &2014335011
 GameObject:
